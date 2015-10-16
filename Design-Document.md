@@ -23,6 +23,78 @@ Für die Raumführung wollen wir an vorhandene Path-Finding Programme anknüpfen
 
 * Requirements and validation criteria: (Kevin)
 
+**Anfordungen und Validierungskriterien**
+
+**Funktionale Anforderungen:**
+
+Auslesen von Marker:
+Texterkennung oder QR-Codes zum Auslesen der Rauminformation.
+Priorität:
+
+Indoor Routing:
+Navigation von Ort zu Ort innerhalb der Hochschule Bonn-Rhein-Sieg Gebäudetrakt C
+Der User kann sich eine Route von einem Standort (seinem Standort) zu einem anderen Standort anzeigen lassen.
+Priorität: 5
+
+Indoor Positionsbestimmung:
+Position des Users soll im Gebäudetrakt angegeben werden. 
+Priorität: 4
+
+Social Network:
+User können sich auf dem System registrieren und anmelden (User können sich mit der Studienbenutzerkennzeichen anmelden.).
+Kommunikationsschnittstelle zum Auffinden von öffentlichen freien Lehrgruppen für bestimme Fächer. Lerngruppen können erstellt werden und sind öffentlich einsehbar.
+ Angemeldete User können öffentliche Nachrichten abschicken. Nachrichten können mit Hashtags z.B. zu bestimmten Lernveranstaltungen versehen werden.
+Priorität: 3
+
+Raumplaner:                                                 
+Es können Räume mit Veranstaltungen bzw. freie Räume gesucht werden. (z.b. Vorlesungen, Übungen). (Räume können von angemeldeten User online bis eine Woche im voraus gebucht werden.)
+Priorität: 2
+
+Augmented Reality:
+Zusammen mit dem Kamerabild können dem User Wegweiser, Routen und Rauminformation angezeigt werden.
+Priorität: 3
+
+**Performenz Anforderungen**
+
+Position des User soll 5 Meter genau dargestellt werden.
+
+**Externe Schnittstellen**
+
+Kamera zum Scannnen der QR-Codes und 
+WLAN, Kompass, Beschleunigungssensor, Gyroskopsensor zur Bestimmung der Userposition.
+Externe Datenbank zum Verwalten der Usernachrichten.
+
+**Design Constraints **
+
+Flure und Räume des Gebäudetrakts werden in 3D modelliert. 
+
+Die Position des Users wird im Gebäudemodell angezeigt.
+
+Rauminformation werden als Infobox über das 3D-Modell angezeigt.
+
+Belegte Räume, Räume mit Vorlesungen, Räume mit Übungen und freie Räume werden im 3D-Modell farblich hervorgehoben.
+
+
+**Qualitätsanforderungen**
+
+Funktionalität
+Angemessenheit: normal
+Richtigkeit: normal
+Sicherheit: gut
+
+Zuverlässigkeit
+Zuverlässigkeit: normal
+Fehlertoleranz: normal
+
+Benutzbarkeit
+Verständlichkeit: gut
+Erlernbarkeit: gut
+Bedienbarkeit: sehr gut
+
+Effizienz
+Zeitverhalten: normal
+Verbrauchsverhalten: normal
+
 * System architecture: (Albert)
 
 * Implementation plan: (Matthias)
