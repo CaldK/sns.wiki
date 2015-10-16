@@ -28,30 +28,30 @@ Für die Raumführung wollen wir an vorhandene Path-Finding Programme anknüpfen
 **Funktionale Anforderungen:**
 
 Auslesen von Marker:
-Texterkennung oder QR-Codes zum Auslesen der Rauminformation.
-Priorität:
+Texterkennung oder QR-Codes zum Auslesen der Rauminformation. <br>
+Priorität: 5
 
 Indoor Routing:
 Navigation von Ort zu Ort innerhalb der Hochschule Bonn-Rhein-Sieg Gebäudetrakt C
-Der User kann sich eine Route von einem Standort (seinem Standort) zu einem anderen Standort anzeigen lassen.
+Der User kann sich eine Route von einem Standort (seinem Standort) zu einem anderen Standort anzeigen lassen. <br>
 Priorität: 5
 
 Indoor Positionsbestimmung:
-Position des Users soll im Gebäudetrakt angegeben werden. 
+Position des Users soll im Gebäudetrakt angegeben werden. <br>
 Priorität: 4
 
 Social Network:
 User können sich auf dem System registrieren und anmelden (User können sich mit der Studienbenutzerkennzeichen anmelden.).
 Kommunikationsschnittstelle zum Auffinden von öffentlichen freien Lehrgruppen für bestimme Fächer. Lerngruppen können erstellt werden und sind öffentlich einsehbar.
- Angemeldete User können öffentliche Nachrichten abschicken. Nachrichten können mit Hashtags z.B. zu bestimmten Lernveranstaltungen versehen werden.
+ Angemeldete User können öffentliche Nachrichten abschicken. Nachrichten können mit Hashtags z.B. zu bestimmten Lernveranstaltungen versehen werden. <br>
 Priorität: 3
 
 Raumplaner:                                                 
-Es können Räume mit Veranstaltungen bzw. freie Räume gesucht werden. (z.b. Vorlesungen, Übungen). (Räume können von angemeldeten User online bis eine Woche im voraus gebucht werden.)
+Es können Räume mit Veranstaltungen bzw. freie Räume gesucht werden. (z.b. Vorlesungen, Übungen). (Räume können von angemeldeten User online bis eine Woche im voraus gebucht werden.) <br>
 Priorität: 2
 
 Augmented Reality:
-Zusammen mit dem Kamerabild können dem User Wegweiser, Routen und Rauminformation angezeigt werden.
+Zusammen mit dem Kamerabild können dem User Wegweiser, Routen und Rauminformation angezeigt werden. <br>
 Priorität: 3
 
 **Performenz Anforderungen**
@@ -60,8 +60,8 @@ Position des User soll 5 Meter genau dargestellt werden.
 
 **Externe Schnittstellen**
 
-Kamera zum Scannnen der QR-Codes und 
-WLAN, Kompass, Beschleunigungssensor, Gyroskopsensor zur Bestimmung der Userposition.
+Kamera zum Scannnen der QR-Codes und AR <br>
+WLAN, Kompass, Beschleunigungssensor, Gyroskopsensor zur Bestimmung der Userposition. <br>
 Externe Datenbank zum Verwalten der Usernachrichten.
 
 **Design Constraints **
@@ -78,21 +78,21 @@ Belegte Räume, Räume mit Vorlesungen, Räume mit Übungen und freie Räume wer
 **Qualitätsanforderungen**
 
 Funktionalität
-Angemessenheit: normal
-Richtigkeit: normal
-Sicherheit: gut
+Angemessenheit: normal <br>
+Richtigkeit: normal <br>
+Sicherheit: gut <br>
 
-Zuverlässigkeit
-Zuverlässigkeit: normal
-Fehlertoleranz: normal
+Zuverlässigkeit <br>
+Zuverlässigkeit: normal <br>
+Fehlertoleranz: normal <br>
 
-Benutzbarkeit
-Verständlichkeit: gut
-Erlernbarkeit: gut
-Bedienbarkeit: sehr gut
+Benutzbarkeit <br>
+Verständlichkeit: gut <br>
+Erlernbarkeit: gut <br>
+Bedienbarkeit: sehr gut <br>
 
-Effizienz
-Zeitverhalten: normal
+Effizienz <br>
+Zeitverhalten: normal <br>
 Verbrauchsverhalten: normal
 
 * System architecture: (Albert)
