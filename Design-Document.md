@@ -23,7 +23,7 @@ Für die Raumführung wollen wir an vorhandene Path-Finding Programme anknüpfen
 
 * Requirements and validation criteria: (Kevin)
 
-**Anfordungen und Validierungskriterien**
+**Anforderungen und Validierungskriterien**
 
 **Funktionale Anforderungen:**
 
