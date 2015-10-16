@@ -64,7 +64,7 @@ Kamera zum Scannnen der QR-Codes und AR <br>
 WLAN, Kompass, Beschleunigungssensor, Gyroskopsensor zur Bestimmung der Userposition. <br>
 Externe Datenbank zum Verwalten der Usernachrichten.
 
-**Design Constraints **
+**Design Constraints**
 
 Flure und Räume des Gebäudetrakts werden in 3D modelliert. 
 
