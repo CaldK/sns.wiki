@@ -99,3 +99,119 @@ Verbrauchsverhalten: normal
 
 * Implementation plan: (Matthias)
 
+**Implementation Plan**
+
+Zur Implementierung des Social Navigation System (SNS) werden wir die Game Engine von
+
+Unity3D nutzen. Die Modellierung der Hochschule wird mit Blender3D entworfen.
+
+Die QR­Codes werden mit hilfe eines Unity Plug­ins oder einer Android Libary angesprochen.
+
+In einer MySql Datenbank werden die wichtigen Daten zu Räumen und sns abgespeichert.
+
+Die Fortbewegung im Gebäude wird mit den Sensoren getrackt. Entweder werden Unity Plugins
+
+dafür verwerdet oder die Android NDK.
+
+Als Iteratives Entwicklungsverfahren verweden wir Scrum
+
+User Stories:
+
+Priorisierung:1 Test­Modell
+
+Die Entwickler wollen die Game engine mit einem Model des Ergeschosses vom C­Gebäude
+
+testen können um Weitere Funktionen Testen zu köennen.
+
+Risiko:10 Schätzung:1 woche
+
+Priorisierung:1 Unity­“Hello World“
+
+Die Model­Designer brauchen ein Ausführbares Programm um das Model zu testen.
+
+Risiko:10 Schätzung:2Tage
+
+Priorisierung:1 „Ortung im Gebäude“
+
+Der User möchte ich meinen Standort im Gebäude bestimmen können indem ich einen QR­Code
+
+vom nächsten Raum einscanne.
+
+Risiko:5 Schätzung:2
+
+Wochen
+
+Priorisierung „Navigation im Gebäude“
+
+Der User möchte seine Fortbewegung im Modell angezeigt bekommen um besser Navigieren zu
+
+können.(User eingabe)
+
+Risiko:3 Schätzung:1 Woche
+
+Priorisierung „Navigation im Gebäude“
+
+Der User möchte seine Fortbewegung im Modell angezeigt bekommen um besser Navigieren zu
+
+können.(Sensoren)
+
+Risiko:3 Schätzung:6
+
+Wochen
+
+Priorisierung „Raum suche“
+
+Der User möchte einen Raum suchen können um sich Informationen zu diesem Raum anzeigen zu
+
+lassen.
+
+Risiko: 3
+
+Schätzung:2 Wochen
+
+Priorisierung „Routen im Gebäude“
+
+Der User möchte den Weg zu dem gesuchten Raum angezeigt bekommen um besser navigieren zu
+
+können.
+
+Risiko: 7 Schätzung:
+
+2 Wochen
+
+Priorisierung: „User muss Account erstellen können“
+
+User möchte einen Account registrieren können um die Sozialen Funktionen benutzen zu können.
+
+Risiko:1 Schätzung:1 Woche
+
+Priorisierung: „sns über raumnutzung“
+
+Lerngruppen wollen sich in Räumen treffen und dieses weiteren Studenten bekannt geben um sich
+
+dem anzuschließen.
+
+Risiko: 3
+
+Schätzung:1 Woche
+
+Priorisierung: „sns über raumnutzung durchsuchen“
+
+Studenten wollen suchen ob sich derzeit Lehrngruppen zu bestimmten Fächern bekannt geben um
+
+sich dem anzuschließen.
+
+Risiko: 3
+
+Schätzung:1 Woche
+
+Priorisierung: „Raumübersicht“
+
+User möchte sich derzeit leere Raume anzeigen lassen um diese für Lerngruppen benutzen zu
+
+können
+
+Risiko: 4 Schätzung:
+
+2 Wochen
+
